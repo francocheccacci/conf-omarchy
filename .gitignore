@@ -1,0 +1,8 @@
+*.key
+*.pem
+*.log
+*.cache
+secrets*
+**/passwd
+**/shadow
+

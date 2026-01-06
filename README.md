@@ -1,0 +1,2 @@
+# conf-omarchy
+Config. Omarchy.
